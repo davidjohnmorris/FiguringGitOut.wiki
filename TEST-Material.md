@@ -56,7 +56,7 @@ These are "rules" for [Semantic Versioning](https://semver.org)
 - PATCH version when you make backwards-compatible bug fixes.
 
 ## Licence
-> from defra github
+> from [Defra github](https://github.com/DEFRA/dst-guides/blob/master/LICENSE)
 
 THIS INFORMATION IS LICENSED UNDER THE CONDITIONS OF THE OPEN GOVERNMENT LICENCE found at:
 
