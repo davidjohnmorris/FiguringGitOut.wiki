@@ -1,3 +1,3 @@
 Welcome to the FiguringGitOut wiki!
 
-![](images/BYlotriTE small.jpg)
+<img src="images/BYlotriTE small.jpg" alt=""/>
