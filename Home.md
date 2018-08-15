@@ -1,3 +1,3 @@
 Welcome to the FiguringGitOut wiki!
 
-![](FiguringGitOut/images/BYlotriTE small.jpg)
+![](https://github.com/davidjohnmorris/FiguringGitOut/images/BYlotriTE small.jpg)
