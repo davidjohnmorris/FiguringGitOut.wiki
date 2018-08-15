@@ -1,6 +1,7 @@
 [![Build Status]()]
 [![Dependency Status]()]
 [![Test Coverage]()]
+
 [see GitHub Developer Guide - Statuses ](https://developer.github.com/v3/repos/statuses/) and [GitHub Developer Guide](https://developer.github.com/v3/repos/statuses/) for other stuff.
 
 
