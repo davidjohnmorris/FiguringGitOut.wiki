@@ -1,3 +1,3 @@
 Welcome to the FiguringGitOut wiki!
 
-<img src="images/BYlotriTE small.jpg" alt=""/>
+<img src="FiguringGitOut/images/BYlotriTE small.jpg" alt=""/>
